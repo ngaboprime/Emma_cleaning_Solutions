@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emma Cleaning Solutions - Professional Cleaning You Can Trust</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandGreen: '#3b8b27',
+                        brandBlue: '#0f3671',
+                        brandBgBlue: '#0c2e61',
+                        brandLightBg: '#f4f7fa'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+
+    <!-- 1. Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo area -->
+            <div class="flex items-center space-x-2">
+                <div class="text-brandBlue font-extrabold text-2xl tracking-tight leading-none">
+                    <span class="text-brandGreen"><i class="fa-solid fa-broom"></i> Emma</span><br>
+                    <span class="text-xs uppercase tracking-widest text-gray-500">Cleaning Solutions</span>
+                </div>
+            </div>
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-8 font-medium text-gray-600">
+                <a href="#" class="text-brandGreen">Home</a>
+                <a href="#about" class="hover:text-brandGreen transition">About Us</a>
+                <a href="#services" class="hover:text-brandGreen transition">Services</a>
+                <a href="#" class="hover:text-brandGreen transition">Gallery</a>
+                <a href="#contact" class="hover:text-brandGreen transition">Contact</a>
+            </nav>
+            <!-- Call to Action -->
+            <a href="tel:0740896016" class="bg-brandGreen text-white px-6 py-2.5 rounded-md font-semibold hover:bg-green-700 transition shadow-sm">Book Now</a>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="relative bg-brandBlue text-white overflow-hidden py-20 lg:py-32">
+        <!-- Background Overlay / Decorative element representing the image -->
+        <div class="absolute inset-0 opacity-20 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80');"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-brandGreen font-bold tracking-wider text-xl uppercase block mb-2">Professional</span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight mb-6">
+                    CLEANING <br>YOU CAN TRUST
+                </h1>
+                <p class="text-lg text-gray-200 mb-8 max-w-lg">
+                    We deliver high-quality cleaning services for Homes, Offices, and Commercial Spaces.
+                </p>
+                
+                <!-- Quick features/Badges -->
+                <div class="flex flex-wrap gap-4 text-sm font-semibold">
+                    <div class="flex items-center space-x-2 bg-white/10 px-4 py-2 rounded-full backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-brandGreen flex items-center justify-center text-white"><i class="fa-solid fa-house text-xs"></i></div>
+                        <span>Homes</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-white/10 px-4 py-2 rounded-full backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-brandGreen flex items-center justify-center text-white"><i class="fa-solid fa-building text-xs"></i></div>
+                        <span>Offices</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-white/10 px-4 py-2 rounded-full backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-brandGreen flex items-center justify-center text-white"><i class="fa-solid fa-shop text-xs"></i></div>
+                        <span>Commercial Spaces</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Circle image cutout layout from original image -->
+            <div class="flex justify-center lg:justify-end">
+                <div class="relative w-72 h-72 sm:w-96 sm:h-96 rounded-full border-8 border-brandGreen overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1627905646269-7f034dcc5738?auto=format&fit=crop&w=600&q=80" alt="Cleaning Professional" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services & Features Overview Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Sidebar: Our Services List -->
+            <div class="bg-brandBgBlue text-white p-8 rounded-2xl shadow-xl flex flex-col justify-between">
+                <div>
+                    <h3 class="text-2xl font-bold border-b border-white/20 pb-4 mb-6 uppercase tracking-wide">Our Services</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen text-xl"></i> <span class="font-medium">Deep Cleaning</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen text-xl"></i> <span class="font-medium">Surface Cleaning</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen text-xl"></i> <span class="font-medium">General Cleaning</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen text-xl"></i> <span class="font-medium">Washrooms Cleaning</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen text-xl"></i> <span class="font-medium">Event & Party Cleaning</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen text-xl"></i> <span class="font-medium">Post-Construction Cleaning</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen text-xl"></i> <span class="font-medium">Schools & Hospitals</span></li>
+                    </ul>
+                </div>
+                <button class="mt-8 bg-brandGreen text-white w-full py-3 rounded-lg font-bold hover:bg-green-700 transition uppercase tracking-wider text-sm">View All Services</button>
+            </div>
+
+            <!-- Main Content Area: We Clean + Trust Banner & Phone Contact -->
+            <div class="lg:col-span-2 bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-2xl font-bold text-brandBlue mb-8 uppercase tracking-wide">We Clean</h3>
+                    <!-- Dynamic Grid Items with Icons -->
+                    <div class="grid grid-cols-2 sm:grid-cols-5 gap-4 text-center mb-8">
+                        <div class="p-4 border border-gray-100 rounded-xl hover:shadow-md transition">
+                            <i class="fa-solid fa-couch text-brandBlue text-3xl mb-3"></i>
+                            <p class="font-semibold text-sm">Furniture</p>
+                        </div>
+                        <div class="p-4 border border-gray-100 rounded-xl hover:shadow-md transition">
+                            <i class="fa-solid fa-rug text-brandBlue text-3xl mb-3"></i>
+                            <p class="font-semibold text-sm">Carpets</p>
+                        </div>
+                        <div class="p-4 border border-gray-100 rounded-xl hover:shadow-md transition">
+                            <i class="fa-solid fa-border-all text-brandBlue text-3xl mb-3"></i>
+                            <p class="font-semibold text-sm">Floors</p>
+                        </div>
+                        <div class="p-4 border border-gray-100 rounded-xl hover:shadow-md transition">
+                            <i class="fa-solid fa-window-maximize text-brandBlue text-3xl mb-3"></i>
+                            <p class="font-semibold text-sm">Glass</p>
+                        </div>
+                        <div class="p-4 border border-gray-100 rounded-xl hover:shadow-md transition">
+                            <i class="fa-solid fa-house-chimney text-brandBlue text-3xl mb-3"></i>
+                            <p class="font-semibold text-sm">Exteriors</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Banner Area -->
+                <div class="bg-brandBgBlue text-white rounded-xl p-5 flex flex-col sm:flex-row justify-between items-center text-center sm:text-left gap-4 mb-6">
+                    <div class="flex items-center space-x-4">
+                        <i class="fa-solid fa-handshake text-brandGreen text-3xl"></i>
+                        <div>
+                            <p class="text-xs text-gray-400 uppercase tracking-wider">Trusted by</p>
+                            <p class="text-xl font-black">250+ Clients</p>
+                        </div>
+                    </div>
+                    <div class="w-px h-10 bg-white/20 hidden sm:block"></div>
+                    <div>
+                        <p class="text-sm font-medium text-gray-300">Book Your Cleaning</p>
+                        <p class="text-xl font-black text-brandGreen">Today</p>
+                    </div>
+                </div>
+
+                <!-- Call Area -->
+                <div id="contact" class="flex flex-col sm:flex-row items-center justify-center gap-4 py-2">
+                    <div class="w-14 h-14 rounded-full bg-brandGreen flex items-center justify-center text-white text-2xl animate-bounce">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="text-center sm:text-left">
+                        <a href="tel:0740896016" class="text-3xl sm:text-4xl font-black text-brandBlue hover:text-brandGreen transition">0740896016</a>
+                        <p class="text-sm text-gray-500 font-medium">Call us now for a free quote!</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. About Us & Why Choose Us Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+            
+            <!-- Left: Text info -->
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold text-brandBlue uppercase tracking-wide border-b-2 border-brandGreen pb-2 inline-block">About Us</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Emma Cleaning Solutions is a trusted cleaning company dedicated to providing exceptional cleaning services for homes, offices, and commercial spaces.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Our trained team uses the best equipment and safe products to ensure a clean, healthy, and sparkling environment.
+                </p>
+                <button class="bg-brandGreen text-white px-6 py-2.5 rounded-lg font-semibold hover:bg-green-700 transition">Learn More</button>
+            </div>
+
+            <!-- Middle: Why Choose Us Checklist -->
+            <div class="space-y-4">
+                <h3 class="text-2xl font-bold text-brandBlue uppercase tracking-wide">Why Choose Us?</h3>
+                <ul class="space-y-3.5">
+                    <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen"></i> <span class="font-semibold text-gray-700">Professional & Trained Staff</span></li>
+                    <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen"></i> <span class="font-semibold text-gray-700">Affordable Pricing</span></li>
+                    <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen"></i> <span class="font-semibold text-gray-700">Quality & Reliable Service</span></li>
+                    <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen"></i> <span class="font-semibold text-gray-700">Modern Equipment</span></li>
+                    <li class="flex items-center space-x-3"><i class="fa-solid fa-circle-check text-brandGreen"></i> <span class="font-semibold text-gray-700">Satisfaction Guaranteed</span></li>
+                </ul>
+            </div>
+
+            <!-- Right: Secondary Image Showcase -->
+            <div class="rounded-2xl overflow-hidden shadow-lg h-80">
+                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Vacuuming Carpet" class="w-full h-full object-cover">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. Footer / Info Strip -->
+    <footer class="bg-brandGreen text-white pt-6 pb-4">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 border-b border-white/20 pb-6 mb-4">
+            <!-- Location -->
+            <div class="flex items-center space-x-3">
+                <i class="fa-solid fa-location-dot text-xl"></i>
+                <span class="font-medium">Rubaga near Red Cross</span>
+            </div>
+            <!-- Email -->
+            <div class="flex items-center space-x-3">
+                <i class="fa-solid fa-envelope text-xl"></i>
+                <a href="mailto:emmacleaningsolution84@gmail.com" class="font-medium hover:underline">emmacleaningsolution84@gmail.com</a>
+            </div>
+            <!-- Social Channels Icons -->
+            <div class="flex space-x-4 text-xl">
+                <a href="#" class="hover:text-brandBlue transition"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="hover:text-brandBlue transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/0740896016" class="hover:text-brandBlue transition"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <!-- Legal Copyright Info -->
+        <div class="text-center text-xs text-white/70">
+            &copy; 2026 Emma Cleaning Solutions. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
